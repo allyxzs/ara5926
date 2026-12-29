@@ -1,0 +1,10 @@
+name: ara5926
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Garden & Orchard Organizer — Record of seedlings, grafts and orchard pruning (ARA 5926, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5926:
+    main: src/main.cr
